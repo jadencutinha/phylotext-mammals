@@ -173,4 +173,4 @@ Counts: primary 4, secondary 30, robustness 49, exploratory 23, check 2, post-ho
 
 | result | role | spec | n | statistic | p | perms | decision | source |
 |---|---|---|---:|---|---:|---:|---|---|
-| Cross-register similarity; H1 on overlap | secondary | descriptive |  | not run |  |  | built and tested (tests/test_zoo.py, 3 fake rows), not run: no signage data collected; moved to future work | `scripts/28_zoo_signage.py` |
+| Cross-register similarity; H1 on overlap | secondary | descriptive |  | see zoo_summary.json |  |  |  | `reports/tables/secondary/zoo_summary.json` |

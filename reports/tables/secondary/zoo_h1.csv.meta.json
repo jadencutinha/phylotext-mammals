@@ -1,0 +1,18 @@
+{
+  "file": "zoo_h1.csv",
+  "sha256": "d23d42cca49737f155b72321d2fca6d9965cfaa5682184a489316e09d4095326",
+  "bytes": 156,
+  "created_utc": "2026-11-30T16:13:23+00:00",
+  "rows": 3,
+  "columns": [
+    "register",
+    "n_species",
+    "r",
+    "p",
+    "permutations"
+  ],
+  "status": "secondary, descriptive (amendment 4, section C)",
+  "source": "signage.csv",
+  "text_spec": "bge-large-en-v1.5 / chunk / strict, full-scale masks",
+  "note": "p-values for completeness only"
+}

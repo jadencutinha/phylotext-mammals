@@ -1,0 +1,53 @@
+row,species_common,species_scientific,exhibit,photo_filename,notes,species_id,method,matched_on,score,note,route,resolved
+1,Asian Small-Clawed Otter,Aonyx cinereus,JungleWorld,,"typed on site 2026-11-28, no photo",Lutra cinerea,legacy_name,Aonyx cinereus,100.0,,scientific name,True
+2,Ebony Langur,Trachypithecus auratus,JungleWorld,,"typed on site 2026-11-28, no photo",Trachypithecus auratus,exact,Trachypithecus auratus,100.0,,scientific name,True
+3,Silver Leaf Langur,Trachypithecus cristatus,JungleWorld,,"typed on site 2026-11-28, no photo",Trachypithecus cristatus,exact,Trachypithecus cristatus,100.0,,scientific name,True
+4,Malayan Tapir,Tapirus indicus,JungleWorld,,"typed on site 2026-11-28, no photo",Tapirus indicus,exact,Tapirus indicus,100.0,,scientific name,True
+5,Matschie's Tree Kangaroo,Dendrolagus matschiei,JungleWorld,,"typed on site 2026-11-28, no photo",Dendrolagus matschiei,exact,Dendrolagus matschiei,100.0,,scientific name,True
+6,White-Cheeked Gibbon,Nomascus leucogenys,JungleWorld,,"typed on site 2026-11-28, no photo",Nomascus leucogenys,exact,Nomascus leucogenys,100.0,,scientific name,True
+7,Rodrigues Fruit Bat,Pteropus rodricensis,JungleWorld,,"typed on site 2026-11-28, no photo",Pteropus rodricensis,exact,Pteropus rodricensis,100.0,,scientific name,True
+8,Collared Lemur,Eulemur collaris,Madagascar!,,"typed on site 2026-11-28, no photo",Eulemur collaris,exact,Eulemur collaris,100.0,,scientific name,True
+9,Coquerel's Sifaka,Propithecus coquereli,Madagascar!,,"typed on site 2026-11-28, no photo",Propithecus coquereli,exact,Propithecus coquereli,100.0,,scientific name,True
+10,Fosa,Cryptoprocta ferox,Madagascar!,,"typed on site 2026-11-28, no photo",Cryptoprocta ferox,exact,Cryptoprocta ferox,100.0,,scientific name,True
+11,Red Ruffed Lemur,Varecia rubra,Madagascar!,,"typed on site 2026-11-28, no photo",Varecia rubra,exact,Varecia rubra,100.0,,scientific name,True
+12,Ring-Tailed Lemur,Lemur catta,Madagascar!,,"typed on site 2026-11-28, no photo",Lemur catta,exact,Lemur catta,100.0,,scientific name,True
+13,Ring-Tailed Mongoose,Galidia elegans,Madagascar!,,"typed on site 2026-11-28, no photo",Galidia elegans,exact,Galidia elegans,100.0,,scientific name,True
+14,Aye-Aye,Daubentonia madagascariensis,World of Darkness,,"typed on site 2026-11-28, no photo",Daubentonia madagascariensis,exact,Daubentonia madagascariensis,100.0,,scientific name,True
+15,Ringtail,Bassariscus astutus,World of Darkness,,"typed on site 2026-11-28, no photo",Bassariscus astutus,exact,Bassariscus astutus,100.0,,scientific name,True
+16,Sand Cat,Felis margarita,World of Darkness,,"typed on site 2026-11-28, no photo",Felis margarita,exact,Felis margarita,100.0,,scientific name,True
+17,Naked Mole Rat,Heterocephalus glaber,World of Darkness,,"typed on site 2026-11-28, no photo",Heterocephalus glaber,exact,Heterocephalus glaber,100.0,,scientific name,True
+18,Fat-Tailed Dwarf Lemur,Cheirogaleus medius,World of Darkness,,"typed on site 2026-11-28, no photo",Cheirogaleus medius,exact,Cheirogaleus medius,100.0,,scientific name,True
+19,Egyptian Fruit Bat,Rousettus aegyptiacus,World of Darkness,,"typed on site 2026-11-28, no photo",Rousettus aegyptiacus,exact,Rousettus aegyptiacus,100.0,,scientific name,True
+20,Seba's Short-Tailed Bat,Carollia perspicillata,World of Darkness,,"typed on site 2026-11-28, no photo",Carollia perspicillata,exact,Carollia perspicillata,100.0,,scientific name,True
+21,Common Vampire Bat,Desmodus rotundus,World of Darkness,,"typed on site 2026-11-28, no photo",Desmodus rotundus,exact,Desmodus rotundus,100.0,,scientific name,True
+22,Western Lowland Gorilla,Gorilla gorilla gorilla,Congo Gorilla Forest,,"typed on site 2026-11-28, no photo",Gorilla gorilla,exact,Gorilla gorilla,100.0,,scientific name,True
+23,Mandrill,Mandrillus sphinx,Congo Gorilla Forest,,"typed on site 2026-11-28, no photo",Mandrillus sphinx,exact,Mandrillus sphinx,100.0,,scientific name,True
+24,Okapi,Okapia johnstoni,Congo Gorilla Forest,,"typed on site 2026-11-28, no photo",Okapia johnstoni,exact,Okapia johnstoni,100.0,,scientific name,True
+25,Red River Hog,Potamochoerus porcus,Congo Gorilla Forest,,"typed on site 2026-11-28, no photo",Potamochoerus porcus,exact,Potamochoerus porcus,100.0,,scientific name,True
+26,African Painted Dog,Lycaon pictus,African Plains,,"typed on site 2026-11-28, no photo",Lycaon pictus,exact,Lycaon pictus,100.0,,scientific name,True
+27,Lion,Panthera leo,African Plains,,"typed on site 2026-11-28, no photo",Panthera leo,exact,Panthera leo,100.0,,scientific name,True
+28,Grevy's Zebra,Equus grevyi,African Plains,,"typed on site 2026-11-28, no photo",Equus grevyi,exact,Equus grevyi,100.0,,scientific name,True
+29,Nyala,Tragelaphus angasii,African Plains,,"typed on site 2026-11-28, no photo",Tragelaphus angasii,exact,Tragelaphus angasii,100.0,,scientific name,True
+30,Spotted Hyena,Crocuta crocuta,African Plains,,"typed on site 2026-11-28, no photo",Crocuta crocuta,exact,Crocuta crocuta,100.0,,scientific name,True
+31,Slender-Horned Gazelle,Gazella leptoceros,African Plains,,"typed on site 2026-11-28, no photo",Gazella leptoceros,exact,Gazella leptoceros,100.0,,scientific name,True
+32,Snow Leopard,Panthera uncia,Himalayan Highlands,,"typed on site 2026-11-28, no photo",Panthera uncia,exact,Panthera uncia,100.0,,scientific name,True
+33,Red Panda,Ailurus fulgens,Himalayan Highlands,,"typed on site 2026-11-28, no photo",Ailurus fulgens,exact,Ailurus fulgens,100.0,,scientific name,True
+34,Gelada,Theropithecus gelada,Gelada Reserve,,"typed on site 2026-11-28, no photo",Theropithecus gelada,exact,Theropithecus gelada,100.0,,scientific name,True
+35,Nubian Ibex,Capra nubiana,Gelada Reserve,,"typed on site 2026-11-28, no photo",Capra nubiana,exact,Capra nubiana,100.0,,scientific name,True
+36,Rock Hyrax,Procavia capensis,Gelada Reserve,,"typed on site 2026-11-28, no photo",Procavia capensis,exact,Procavia capensis,100.0,,scientific name,True
+37,Aardvark,Orycteropus afer,Other exhibits,,"typed on site 2026-11-28, no photo; exhibit header is the author's grouping, not a posted exhibit name",Orycteropus afer,exact,Orycteropus afer,100.0,,scientific name,True
+38,Amur Tiger,Panthera tigris,Other exhibits,,"typed on site 2026-11-28, no photo; exhibit header is the author's grouping, not a posted exhibit name",Panthera tigris,exact,Panthera tigris,100.0,,scientific name,True
+39,Grizzly Bear,Ursus arctos,Other exhibits,,"typed on site 2026-11-28, no photo; exhibit header is the author's grouping, not a posted exhibit name",Ursus arctos,exact,Ursus arctos,100.0,,scientific name,True
+40,American Bison,Bison bison,Other exhibits,,"typed on site 2026-11-28, no photo; exhibit header is the author's grouping, not a posted exhibit name",Bos bison,legacy_name,Bison bison,100.0,,scientific name,True
+41,California Sea Lion,Zalophus californianus,Other exhibits,,"typed on site 2026-11-28, no photo; exhibit header is the author's grouping, not a posted exhibit name",Zalophus californianus,exact,Zalophus californianus,100.0,,scientific name,True
+42,Southern White Rhinoceros,Ceratotherium simum,Other exhibits,,"typed on site 2026-11-28, no photo; exhibit header is the author's grouping, not a posted exhibit name",Ceratotherium simum,exact,Ceratotherium simum,100.0,,scientific name,True
+43,Père David's Deer,Elaphurus davidianus,Other exhibits,,"typed on site 2026-11-28, no photo; exhibit header is the author's grouping, not a posted exhibit name",Elaphurus davidianus,exact,Elaphurus davidianus,100.0,,scientific name,True
+44,Asian Elephant,Elephas maximus,Seasonal exhibits,,"typed on site 2026-11-28, no photo; exhibit header is the author's grouping, not a posted exhibit name",Elephas maximus,exact,Elephas maximus,100.0,,scientific name,True
+45,Greater One-Horned Rhinoceros,Rhinoceros unicornis,Seasonal exhibits,,"typed on site 2026-11-28, no photo; exhibit header is the author's grouping, not a posted exhibit name",Rhinoceros unicornis,exact,Rhinoceros unicornis,100.0,,scientific name,True
+46,Fennec Fox,Vulpes zerda,Seasonal exhibits,,"typed on site 2026-11-28, no photo; exhibit header is the author's grouping, not a posted exhibit name",Vulpes zerda,exact,Vulpes zerda,100.0,,scientific name,True
+47,Giant Anteater,Myrmecophaga tridactyla,Seasonal exhibits,,"typed on site 2026-11-28, no photo; exhibit header is the author's grouping, not a posted exhibit name",Myrmecophaga tridactyla,exact,Myrmecophaga tridactyla,100.0,,scientific name,True
+48,Linne's Two-Toed Sloth,Choloepus didactylus,Seasonal exhibits,,"typed on site 2026-11-28, no photo; exhibit header is the author's grouping, not a posted exhibit name",Choloepus didactylus,exact,Choloepus didactylus,100.0,,scientific name,True
+49,North American Porcupine,Erethizon dorsatum,Seasonal exhibits,,"typed on site 2026-11-28, no photo; exhibit header is the author's grouping, not a posted exhibit name",Erethizon dorsatum,exact,Erethizon dorsatum,100.0,,scientific name,True
+50,Miniature Donkey,Equus asinus,Seasonal exhibits,,"typed on site 2026-11-28, no photo; exhibit header is the author's grouping, not a posted exhibit name",Equus asinus,exact,Equus asinus,100.0,,scientific name,True
+51,Nubian Goat,Capra hircus,Seasonal exhibits,,"typed on site 2026-11-28, no photo; exhibit header is the author's grouping, not a posted exhibit name",Capra hircus,exact,Capra hircus,100.0,,scientific name,True
+52,Shetland Sheep,Ovis aries,Seasonal exhibits,,"typed on site 2026-11-28, no photo; exhibit header is the author's grouping, not a posted exhibit name",Ovis aries,exact,Ovis aries,100.0,,scientific name,True
