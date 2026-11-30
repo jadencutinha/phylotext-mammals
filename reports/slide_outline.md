@@ -12,5 +12,5 @@
 | 8 | Within orders: signal where the texts are informative | `reports/figures/final/fig05_per_order.png` |
 | 9 | Is it the tree? Posterior-tree robustness | `reports/figures/final/fig06_posterior_trees.png` |
 | 10 | Charisma: popular species are described alike (exploratory), and text length explains the negative r (post-hoc) | `reports/figures/final/fig07_pageview_quartiles.png`, `reports/figures/final/fig08_length_matched_posthoc.png` |
-| 11 | Register: Animal Diversity Web tracks the tree better than Wikipedia (secondary) | `reports/figures/final/fig09_adw_vs_wikipedia.png` (add `fig10_charisma.png` if analysis B runs) |
-| 12 | Limitations and future work | none (from `reports/limitations_inventory.md`: the zoo signage pipeline, and analysis B if still incomplete) |
+| 11 | Register: Animal Diversity Web tracks the tree better than Wikipedia (secondary) | `reports/figures/final/fig09_adw_vs_wikipedia.png` (and `fig10_charisma.png`, analysis B) |
+| 12 | Limitations and future work | none (from `reports/limitations_inventory.md`: including analysis B, and the unverified sign text in analysis C) |

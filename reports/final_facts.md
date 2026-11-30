@@ -304,8 +304,26 @@ Source: `reports/tables/secondary/register_comparison.csv`, `register_bootstrap.
 
 ### Secondary B and C
 
-- **B:** not run as of 2026-11-11. The hand labels are not yet committed and no model request has been sent; the results index rows are placeholders. Source: `reports/final_results_index.md`.
-- **C:** built and tested on 3 fake rows; not run because no signage was collected. Moved to future work. Source: `reports/final_results_index.md`, `tests/test_zoo.py`.
+- **B (updated 2026-11-30; at the 2026-11-11 lock it had not run):** run on 2026-11-19, after the hand labels were committed (`f8f1711`). Secondary; it does not change any H1 or H2 conclusion.
+  - Dimensions: anthropomorphism, aesthetic and human relevance were retained. Warmth was dropped (author–model agreement 0.490, below the 0.5 floor).
+  - B1, text ~ charisma given length and pageviews (283 species): partial r = −0.268, one-sided p = 1.0000. The registered criterion (partial r > 0 with p < 0.05) was **not met**.
+  - B2, text ~ phylogeny given ecology, length and charisma (283 species): partial r = 0.029, p = 0.0472, against 0.020 in the primary H2 model (change +0.009).
+  - B3, extended MRM (descriptive, two-sided): charisma β = −0.280, p = 0.0001; phylogeny β = 0.030, p = 0.0811; R² = 0.1039.
+  - Diagnostic, **not pre-registered** and requested after B ran (no p-values; does not change B1–B3): adding pair length level to the B1 controls gives partial r = −0.018.
+
+  Source: `reports/tables/secondary/charisma_agreement.csv`, `charisma_tests.csv`, `charisma_mrm.csv`, `charisma_diagnostic.csv`.
+- **C (updated 2026-11-30; at the 2026-11-11 lock it had not run):** run on 2026-11-30. **Provisional and descriptive only**, based on author-reported, unverified sign text (no photos or original notes; verbatim accuracy not established); see the deviations below.
+  - 52 signs, all matched to MDD by scientific name; 50 species are in the frozen set, and 14 (all Carnivora) have ADW text.
+  - Median cosine similarity: sign–Wikipedia 0.784 (50 species), between-species baseline 0.644. Sign–Wikipedia exceeds the baseline for 47 of 50 species.
+  - H1 on the overlap (999 permutations, p for completeness only): sign r = −0.063, p = 0.813 (50 species); Wikipedia r = 0.010, p = 0.489 (same 50); ADW r = −0.082, p = 0.752 (14 Carnivora, not directly comparable).
+  - The sign texts are uniform in length (36–54 words, median 44), which adds to the need for verification.
+
+  Source: `reports/tables/secondary/zoo_summary.json`, `zoo_h1.csv`, `zoo_similarity.csv`.
+- **C, deviations (note dated 2026-11-30).** Both were known, and this note was written, before any Analysis C result existed.
+  1. **No photos.** The camera was not working. The author reports that the text comes from signs at the Bronx Zoo, typed on site on 2026-11-28. Amendment 4 §C expects a photo of each sign, so `photo_filename` is blank in every row. The check of each row against its photo could not be done, so the transcriptions cannot be independently verified. A typo in a name would appear as an unmatched sign. *(Revised 2026-11-30, after the Analysis C results were seen; no data or result changed.)* This note first said the author reported typing the signs "word for word". That wording was withdrawn because no photos, original notes or other evidence are available to support it. Amendment 4 §C requires verbatim transcription; whether the text is verbatim is **not established**, which is a further deviation. Any Analysis C result must be reported with this caveat, as based on author-reported, unverified sign text. On 2026-11-30, also after the results were seen, the author confirmed having typed all of the text from the signs; this is the author's statement, not independent verification.
+  2. **Raw transcriptions committed to the public repository.** Commit `4913551` (2026-11-28) added `data/raw/zoo_signage/raw_transcriptions_20261128.txt` to `main`, contrary to Amendment 4, Change 1 (part C, "What is committed"). When this note was written, the file was still on `main` and its removal was pending. Deleting it in a later commit will leave it in the git history.
+
+  Source: `data/raw/zoo_signage/field_checklist.md`, `docs/preregistration_amendment_secondary.md`, git history.
 
 ## Discussion (facts the discussion can draw on)
 
@@ -331,7 +349,6 @@ See `reports/limitations_inventory.md` for the deduplicated list with sources.
 
 ## Future work
 
-- Analysis B, if the hand labels are not completed: everything up to the model call is built and tested (`scripts/31_annotate.py`, `32_charisma_analysis.py`, `tests/test_charisma.py`). Source: `reports/week7_report.md` §5.
-- Analysis C, zoo signage: the pipeline is built and tested on 3 fake rows (`scripts/28_zoo_signage.py`, `tests/test_zoo.py`); it needs a transcribed `data/raw/zoo_signage/signage.csv`. Source: `reports/final_results_index.md`.
+- Analysis C, zoo signage (updated 2026-11-30): run, but provisional. A return visit to photograph the signs would allow the transcriptions to be checked. Source: `reports/limitations_inventory.md`, item 26.
 - The full 12-variant grid and 100 posterior trees at full scale: not run (Amendment 3 limits these to 3 variants and 20 trees). Source: `docs/preregistration_amendment_fullscale.md` §8.
 - A nonlinear phylogeny model: the cap result is exploratory at both scales and was chosen after seeing the data. Source: `docs/preregistration_amendment_h2.md` §9, `reports/week5_notes.md`.

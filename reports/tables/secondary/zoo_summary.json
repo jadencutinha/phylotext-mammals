@@ -1,0 +1,16 @@
+{
+  "n_signed_species": 52,
+  "n_with_wikipedia": 50,
+  "n_with_adw": 14,
+  "median_sign_wiki": 0.7843188941478729,
+  "median_baseline": 0.6444721337483854,
+  "median_sign_adw": 0.8048924803733826,
+  "median_wiki_adw": 0.9025609493255615,
+  "share_sign_wiki_above_baseline": 0.94,
+  "n_species_by_scientific_name": 52,
+  "n_species_by_common_name": 0,
+  "n_common_name_rows_ambiguous": 0,
+  "n_common_name_rows_no_match": 0,
+  "n_in_frozen_set": 50,
+  "h1_computed": true
+}

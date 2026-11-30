@@ -1,0 +1,24 @@
+{
+  "file": "zoo_resolution.csv",
+  "sha256": "ab1f048fb272901baf17246d3640ddd3cbf5aefa57ddc55ab9009957d94cb86e",
+  "bytes": 9573,
+  "created_utc": "2026-11-30T16:13:04+00:00",
+  "rows": 52,
+  "columns": [
+    "row",
+    "species_common",
+    "species_scientific",
+    "exhibit",
+    "photo_filename",
+    "notes",
+    "species_id",
+    "method",
+    "matched_on",
+    "score",
+    "note",
+    "route",
+    "resolved"
+  ],
+  "source": "signage.csv",
+  "rule": "printed scientific name: current name, then MDD legacy and synonym names, then fuzzy at the engine thresholds; no scientific name printed: exact normalized match to MDD main or other common names (amendment 5, section D)"
+}

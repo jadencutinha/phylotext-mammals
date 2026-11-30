@@ -2,7 +2,7 @@
 
 Does text-embedding similarity between mammal species descriptions recover the evolutionary tree, or does it mainly reflect human attention and charisma? This repo compares a text-distance matrix (from Wikipedia description embeddings) with a phylogenetic-distance matrix (from the Upham et al. 2019 mammal tree) using Mantel and partial Mantel tests.
 
-**Current state: Week 8, results locked 2026-11-11 (analysis B pending the hand labels; analysis C not run). The analysis is pre-registered in [`docs/preregistration.md`](docs/preregistration.md), its H2 amendment [`docs/preregistration_amendment_h2.md`](docs/preregistration_amendment_h2.md), the full-scale amendment [`docs/preregistration_amendment_fullscale.md`](docs/preregistration_amendment_fullscale.md) and the secondary-analyses amendment [`docs/preregistration_amendment_secondary.md`](docs/preregistration_amendment_secondary.md). Every result is listed in [`reports/final_results_index.md`](reports/final_results_index.md). H1 and H2 have been run on the Carnivora pilot ([`reports/week4_report.md`](reports/week4_report.md), [`reports/week5_report.md`](reports/week5_report.md)) and on all mammals ([`reports/week6_report.md`](reports/week6_report.md)).** In the pilot the text–phylogeny correlation is small (r = 0.033 on 284 species) and not significant after controlling for ecology and article length (partial r = 0.020, p = 0.13). At full scale (4,611 species) the primary correlation is slightly negative (r = −0.028), so H1 is not supported and H2 rule (a) fails. Within bats, primates and artiodactyls it is clearly positive, and with common-name head nouns left unmasked it is r = 0.19. In both sets, popular species pairs are described more alike and the tree signal is stronger among obscure species.
+**Current state: Week 8, results locked 2026-11-11 (analysis B run 2026-11-19, after the lock; analysis C run 2026-11-30, provisional: unverified sign text). The analysis is pre-registered in [`docs/preregistration.md`](docs/preregistration.md), its H2 amendment [`docs/preregistration_amendment_h2.md`](docs/preregistration_amendment_h2.md), the full-scale amendment [`docs/preregistration_amendment_fullscale.md`](docs/preregistration_amendment_fullscale.md) and the secondary-analyses amendment [`docs/preregistration_amendment_secondary.md`](docs/preregistration_amendment_secondary.md). Every result except those of the Amendment 5 extensions, which are in [`reports/tables/extensions/`](reports/tables/extensions/), is listed in [`reports/final_results_index.md`](reports/final_results_index.md). H1 and H2 have been run on the Carnivora pilot ([`reports/week4_report.md`](reports/week4_report.md), [`reports/week5_report.md`](reports/week5_report.md)) and on all mammals ([`reports/week6_report.md`](reports/week6_report.md)).** In the pilot the text–phylogeny correlation is small (r = 0.033 on 284 species) and not significant after controlling for ecology and article length (partial r = 0.020, p = 0.13). At full scale (4,611 species) the primary correlation is slightly negative (r = −0.028), so H1 is not supported and H2 rule (a) fails. Within bats, primates and artiodactyls it is clearly positive, and with common-name head nouns left unmasked it is r = 0.19. In both sets, popular species pairs are described more alike and the tree signal is stronger among obscure species.
 
 The pilot is the default configuration (order Carnivora). Every script also takes `--clade mammalia` (or `make ... CLADE=mammalia`), which deep-merges `clades.mammalia` in `config.yaml` over the defaults and writes to `mammalia/` subdirectories of `data/interim`, `data/processed` and `reports/tables`.
 
@@ -19,8 +19,8 @@ The pilot is the default configuration (order Carnivora). Every script also take
 | within orders (descriptive) | | positive in Artiodactyla 0.283, Chiroptera 0.214, Lagomorpha 0.143, Primates 0.139; near 0 in Rodentia and Eulipotyphla |
 | post-hoc D, length-matched | | r_LM = +0.017, two-sided p = 0.025 |
 | secondary A, ADW − Wikipedia (246 species) | Δ H1 = +0.056 [+0.019, +0.095] | |
-| secondary B (LLM charisma) | pending: hand labels not yet committed | |
-| secondary C (zoo signage) | built and tested, not run (no data); future work | |
+| secondary B (LLM charisma) | run 2026-11-19, after the lock. B1 criterion not met: partial r = −0.268, one-sided p = 1.0000. B2: partial r = 0.029, p = 0.0472. Secondary; does not change H1 or H2 | |
+| secondary C (zoo signage) | run 2026-11-30; provisional and descriptive only, based on author-reported, unverified sign text (no photos or original notes; verbatim accuracy not established); see `reports/limitations_inventory.md`, item 26 | |
 
 Supporting material for the write-up: [`reports/final_facts.md`](reports/final_facts.md) (verified facts by paper section, with the pre-registration history), [`reports/methods_parameters.md`](reports/methods_parameters.md), [`reports/limitations_inventory.md`](reports/limitations_inventory.md) and [`reports/slide_outline.md`](reports/slide_outline.md).
 
@@ -54,8 +54,8 @@ The first `make embed` downloads the two embedding models from the Hugging Face 
 | 3 | `secondary` | 26 (post-hoc D), 29 (ADW), 30 (register comparison) | ADW on the first run only: one request per 8 s, about 3 h; `OFFLINE=1` afterwards | | not timed |
 | 4 | `final` | 33 (results index), 34 (number check), 35 (final figures) | no | | about 10 s |
 | not in `all` | `charisma` | 31 (`--run 1`, then `--run 2`), 32 | Anthropic API | `ANTHROPIC_API_KEY`; the 50 hand labels committed; `pip install -e .[annotation]` (in `requirements.lock`); about US$1.60 | about 20 min estimated; responses cached |
-| not in `all` | `zoo` | 28 | no | `data/raw/zoo_signage/signage.csv` (field checklist: `data/raw/zoo_signage/field_checklist.md`) | not run |
-| not in `all` | `extensions` | 36 (commercial embeddings), 37 (TF-IDF), 38 (section groups) | OpenAI API (36 only) | Amendment 5 committed; `OPENAI_API_KEY`; `pip install -e .[extensions]`; about US$0.20 (`make api-estimate` prints the estimate and sends nothing) | not run |
+| not in `all` | `zoo` | 28 | no | `data/raw/zoo_signage/signage.csv` (field checklist: `data/raw/zoo_signage/field_checklist.md`) | run 2026-11-30 (provisional) |
+| not in `all` | `extensions` | 36 (commercial embeddings), 37 (TF-IDF), 38 (section groups) | OpenAI API (36 only) | Amendment 5 committed; `OPENAI_API_KEY`; `pip install -e .[extensions]`; about US$0.20 (`make api-estimate` prints the estimate and sends nothing) | all three run 2026-11-19 at both scales (36 with OpenAI only) |
 
 No step needs Adroit. `scripts/slurm/embed_adroit.sh` is an optional cluster route for the full-scale embeddings, which ran on the laptop's GPU in 84–206 s per specification. After the charisma or zoo step, rerun `make final` to fill their rows and draw figure 10.
 
@@ -259,6 +259,8 @@ The palette was checked under simulated colour-vision deficiency. The figure pla
 ### Extension analyses (Amendment 5, designed after the lock)
 
 [`docs/preregistration_amendment_extensions.md`](docs/preregistration_amendment_extensions.md) adds three secondary analyses, designed after the main results were locked. None of them can change an H1 or H2 conclusion.
+
+All three ran on 2026-11-19 at both scales: A (OpenAI only), B (TF-IDF) and C (section groups). Dates are US Eastern; the table metadata is in UTC and reads 2026-11-20. The results are in `reports/tables/extensions/` (pilot) and `reports/tables/extensions/mammalia/` (full scale); they are not in `reports/final_results_index.md`. These letters are Amendment 5's own, separate from Amendment 4's secondary analyses A–C.
 
 | stage | script | analysis |
 |---|---|---|
