@@ -71,6 +71,8 @@ Everything up to the model call is built and tested.
 
 **Next:** the author labels the 50 texts and commits the sheet. Then run 1, run 2 and the analysis follow (about 20 minutes), and the index is regenerated.
 
+*Note added 2026-11-30:* the labels were committed in `f8f1711`, and analysis B ran on 2026-11-19. See "Secondary B and C" in `reports/final_facts.md`. The rest of this section keeps its Week 7 text.
+
 ## 6. Secondary C: zoo signage (ready for data)
 
 `data/raw/zoo_signage/template.csv` has the six registered columns. `scripts/28_zoo_signage.py` reconciles printed names to MDD, masks with the full-scale vocabulary, embeds, compares each sign with Wikipedia (and with ADW where present), and computes H1 on the overlap once at least 10 signed species fall in the frozen set.
@@ -78,6 +80,8 @@ Everything up to the model call is built and tested.
 On 3 fake rows it ran end to end: all three names resolved, including the printed trinomial *Gorilla gorilla gorilla*; similarity was computed; and H1 was correctly skipped. Sign transcriptions stay in `data/raw/` and never reach report tables.
 
 **Next:** transcribe the signs into `data/raw/zoo_signage/signage.csv` after the visit and run the script.
+
+*Note added 2026-11-30:* C has since been run. Its results are provisional and descriptive only, based on author-reported, unverified sign text (no photos or original notes; verbatim accuracy not established). See "Secondary B and C" in `reports/final_facts.md` and item 26 in `reports/limitations_inventory.md`. The rest of this report keeps its Week 7 text.
 
 ## 7. Locked results and Week 8 preparation
 

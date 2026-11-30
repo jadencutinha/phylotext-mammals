@@ -68,7 +68,7 @@ Every parameter of the analysis, with the place where it is set and the place wh
 | pageviews | \|Δ log(1 + median monthly pageviews)\| | prereg §7 |
 | combined attention | Euclidean distance on standardized log pageviews and log length (Week 4 diagnostics only; not used in H2) | prereg §7; Amendment 2 §4 |
 | mean log pageviews | The mean of the two species' log pageviews (similarity covariate; exploratory quartiles) | prereg §7 |
-| charisma content (B) | Euclidean distance on the standardized mean scores of retained dimensions (pending) | Amendment 4 §B |
+| charisma content (B) | Euclidean distance on the standardized mean scores of retained dimensions (anthropomorphism, aesthetic, human relevance; warmth dropped) | Amendment 4 §B |
 
 ## Trait list
 
